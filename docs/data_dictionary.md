@@ -26,8 +26,8 @@ This document describes the primary variables used in the Earnings Post College 
 | Feature | Description |
 |---|---|
 | `debt_to_earnings` | Ratio of median graduate debt to median earnings |
-| Pell Grant quartile | Institution grouped by percentage of Pell Grant recipients |
-| Cost quartile | Institution grouped by average cost of attendance |
-| Ownership category | Public, private nonprofit, or private for-profit |
+| `pell_group` | Institution grouped by percentage of Pell Grant recipients |
+| `cost_group` | Institution grouped by average cost of attendance |
+| `control-label` | Public, private nonprofit, or private for-profit |
 
 **Note:** These variables describe institutions rather than individual students. Definitions and measurement details are based on the College Scorecard dataset.
