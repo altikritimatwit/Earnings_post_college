@@ -47,10 +47,13 @@ The project uses Python for data cleaning, exploratory analysis, statistical ana
 
 **Libraries and tools:**
 - Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
 - Google Colab
+- Google Drive
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
 **Analysis techniques:**
 - Data cleaning and preprocessing
@@ -125,7 +128,7 @@ Earnings_post_college/
 3. Install the required Python libraries:
 
    ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn scipy jupyter
+   pip install pandas numpy matplotlib seaborn scikit-learn 
    ```
 
 4. Download the College Scorecard institutional dataset from the [official data source](https://collegescorecard.ed.gov/data/).
